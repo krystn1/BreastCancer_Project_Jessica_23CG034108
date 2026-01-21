@@ -1,0 +1,6 @@
+Name: Jessica Ogbonna
+Matric Number: 23CG034108
+Machine Learning Algorithm Used: Logistic Regression
+Model Persistence Method: Joblib
+Live URL: https://your-render-link.onrender.com
+GitHub Repository: https://github.com/yourusername/BreastCancer_Project_Jessica_XXXXXX
